@@ -1,0 +1,6 @@
+{
+  "name": "The Cabals",
+  "description": "Infinite macro-domination simulation game. Ascend from a Mushin room to Aso Rock with dual-interface operations, alliances, and street wars.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
